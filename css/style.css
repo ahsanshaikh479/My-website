@@ -1038,7 +1038,8 @@ footer a:hover {
 }
 
 .academic-card:hover .academic-number {
-    color: #f5ead1;
+    /* color: #f5ead1; */
+    color: #e1c584;
 }
 
 .academic-card h4 {
