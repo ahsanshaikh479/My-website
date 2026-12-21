@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Gallery | APSIS Hyderabad</title>
     <meta name="description" content="Photo gallery of Army Public School for International Studies, Hyderabad.">
-    <link rel="icon" href="images/logo.png">
     <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/style.css">
@@ -17,24 +16,28 @@
         <div class="container d-flex justify-content-between"><span><i class="bi bi-envelope me-2"></i>info.apsishyd@gmail.com</span><span><i class="bi bi-telephone me-2"></i>0319-3709706</span></div>
     </div>
     <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
-        <div class="container"><a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.png" class="logo"><span><strong>APSIS</strong><small>Army Public School for International Studies</small></span></a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="nav">
-                <ul class="navbar-nav ms-auto">
-                    <li><a class="nav-link" href="index.html">Home</a></li>
-                    <li><a class="nav-link" href="about.html">About Us</a></li>
-                    <li><a class="nav-link" href="academics.html">Academics</a></li>
-                    <li><a class="nav-link" href="faculty.html">Faculty</a></li>
-                    <!-- <li><a class="nav-link" href="campus-life.php">Campus Life</a></li> -->
-                    <li><a class="nav-link active" href="gallery.html">Gallery</a></li>
-                    <!-- <li><a class="nav-link" href="news.php">News & Events</a></li> -->
-                    <li><a class="btn btn-gold px-4 ms-lg-2" href="contact.html">Contact Us</a></li>
-                </ul>
-            </div>
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.png"
+              alt="APSIS Logo" class="logo"><span class="brand-name">Army Public School<br>for International Studies</span></a>
+          <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span
+              class="navbar-toggler-icon"></span></button>
+          <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+              <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+              <li class="nav-item"><a class="nav-link" href="academics.html">Academics</a></li><li class="nav-item"><a class="nav-link" href="faculty.php">Faculty</a></li>
+              <!-- <li class="nav-item"><a class="nav-link" href="campus-life.php">Campus Life</a></li> -->
+              <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+              <!-- <li class="nav-item"><a class="nav-link" href="news.php">News & Events</a></li> -->
+              <li class="nav-item ms-lg-2"><a class="btn btn-gold px-4" href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
         </div>
-    </nav>
+      </nav>
     <div class="page-banner">
         <div class="container">
-            <div class="section-label light">GALLERY</div>
+            <!-- <div class="section-label light">GALLERY</div> -->
             <h1>Moments at APSIS</h1>
             <p>Memories from our school events, celebrations and activities.</p>
         </div>
@@ -44,7 +47,7 @@
             <div class="section-heading text-center">
                 <div class="section-label">PHOTO ALBUMS</div>
                 <h2>Our School <span>Events</span></h2>
-                <p>Select an event to view its photographs.</p>
+                <!-- <p>Select an event to view its photographs.</p> -->
             </div>
             <div class="row g-4 mt-3" id="eventGrid"></div>
         </div>
@@ -115,7 +118,7 @@
         },
         {
             "title": "Investiture Ceremony",
-            "folder": "images/gallery/Investiture-ceremony",
+            "folder": "images/gallery/investiture-ceremony",
             "images": [
                 "invest-1.jpeg",
                 "invest-2.jpeg",
