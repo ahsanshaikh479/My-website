@@ -929,6 +929,28 @@ footer a:hover {
     opacity: .85
 }
 
+/*logo css start*/
+
+.navbar-brand .brand-name { display: block; font-family: 'DM Sans', sans-serif, serif; font-weight: 700; font-size: 17px; line-height: 1.2; color: var(--green); white-space: normal }
+@media (max-width: 575.98px) { .navbar-brand .brand-name { font-size: 14px } }
+
+/*logo css start*/
+
+
+/*foooter social css start*/
+
+.social-links { display: flex; gap: 10px }
+footer .social-links a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin: 0; border-radius: 50%; border: 1px solid #ffffff30; color: #fff; font-size: 18px; transition: .25s }
+footer .social-links a:hover { background: #e0c77e; border-color: #e0c77e; color: #102a1d }
+
+.info-card .social-links a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin: 0; border-radius: 50%; border: 1px solid var(--green); background: var(--green); color: #fff; font-size: 18px; text-decoration: none; transition: .25s }
+.info-card .social-links a:hover { background: #e0c77e; border-color: #e0c77e; color: #102a1d }
+.info-card p { overflow-wrap: break-word }
+@media (min-width: 992px) { .info-card { padding: 30px 18px } }
+
+
+/*foooter social css end*/
+
 
 /* new acadmic css section */
 
@@ -1086,22 +1108,28 @@ footer a:hover {
     color: #947027;
 }
 
-/* RESPONSIVE */
 
-@media (max-width: 767px) {
-    .academic-card {
-        min-height: auto;
-        padding: 28px 22px;
-    }
-
-    .academic-icon {
-        width: 72px;
-        height: 72px;
-        font-size: 32px;
-    }
-
-    .academic-card p {
-        min-height: auto;
-    }
+/*faculty mobile responsive*/
+@media (max-width: 575.98px) {
+    .faculty-tabs { gap: 8px }
+    .faculty-tabs .nav-item { flex: 1 1 auto }
+    .faculty-tabs .nav-link { width: 100%; padding: 10px 14px; font-size: 14px; text-align: center }
 }
 
+/*faculty mobile responsive*/
+
+/*recent news start*/
+.news-item { display: flex; gap: 20px; align-items: flex-start; background: #fff; border-radius: 15px; border-left: 4px solid var(--gold); padding: 20px; margin-bottom: 16px; box-shadow: 0 8px 30px #173f2b12; transition: .3s }
+.news-item:hover { transform: translateY(-3px); box-shadow: 0 12px 34px #173f2b1f }
+.news-date { flex: 0 0 74px; background: var(--green); color: #fff; border-radius: 12px; text-align: center; padding: 10px 6px; line-height: 1.15 }
+.news-date strong { display: block; font-family: 'Playfair Display', serif; font-size: 28px }
+.news-date span { display: block; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #e0c77e }
+.news-date small { font-size: 11px; opacity: .8 }
+.news-text { min-width: 0 }
+.news-text h3 { font-size: 19px; margin: 4px 0 6px }
+.news-text p { margin: 0; color: var(--muted) }
+.news-tag { display: inline-block; background: var(--gold); color: #fff; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; padding: 3px 10px; border-radius: 50px }
+@media (max-width: 575.98px) { .news-item { gap: 14px; padding: 16px } .news-date { flex-basis: 62px } .news-date strong { font-size: 24px } .news-text h3 { font-size: 17px } }
+
+
+/*recent news end*/
