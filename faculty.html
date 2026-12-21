@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Faculty | APSIS Hyderabad</title>
-    <meta name="description" content="Meet the teachers of Army Public School for International Studies, Hyderabad - Senior Section and Primary & Eye.">
+    <meta name="description" content="Meet the teachers of Army Public School for International Studies, Hyderabad - Administration, Senior, Middle, Primary and Early Years sections.">
+    <meta name="theme-color" content="#173f2b">
     <link rel="icon" href="images/logo.png">
     <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
@@ -14,27 +15,31 @@
 
 <body>
     <div class="topbar">
-        <div class="container d-flex justify-content-between"><span><i class="bi bi-envelope me-2"></i>info.apsishyd@gmail.com</span><span><i class="bi bi-telephone me-2"></i>0319-3709706</span></div>
+        <div class="container d-flex justify-content-center justify-content-sm-between flex-wrap gap-1 gap-sm-3"><span><i class="bi bi-envelope me-2"></i>info.apsishyd@gmail.com</span><span><i class="bi bi-telephone me-2"></i>0319-3709706</span></div>
     </div>
     <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
-        <div class="container"><a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.png" class="logo"><span><strong>APSIS</strong><small>Army Public School for International Studies</small></span></a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="nav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="academics.html">Academics</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="faculty.html">Faculty</a></li>
-                    <!-- <li class="nav-item"><a class="nav-link" href="campus-life.php">Campus Life</a></li> -->
-                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-                    <!-- <li class="nav-item"><a class="nav-link" href="news.php">News & Events</a></li> -->
-                    <li class="nav-item ms-lg-2"><a class="btn btn-gold px-4" href="contact.html">Contact Us</a></li>
-                </ul>
-            </div>
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.png"
+              alt="APSIS Logo" class="logo"><span class="brand-name">Army Public School<br>for International Studies</span></a>
+          <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span
+              class="navbar-toggler-icon"></span></button>
+          <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+              <li class="nav-item"><a class="nav-link active" href="index.php">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="admissions.php">Admissions</a></li>
+              <li class="nav-item"><a class="nav-link" href="academics.php">Academics</a></li><li class="nav-item"><a class="nav-link" href="faculty.php">Faculty</a></li>
+              <!-- <li class="nav-item"><a class="nav-link" href="campus-life.php">Campus Life</a></li> -->
+              <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.php">About Us</a></li>
+              <!-- <li class="nav-item"><a class="nav-link" href="news.php">News & Events</a></li> -->
+              <li class="nav-item ms-lg-2"><a class="btn btn-gold px-4" href="contact.php">Contact Us</a></li>
+            </ul>
+          </div>
         </div>
-    </nav>
+      </nav>
     <div class="page-banner">
         <div class="container">
-            <div class="section-label light">OUR TEAM</div>
+            <!-- <div class="section-label light">OUR TEAM</div> -->
             <h1>Our Faculty</h1>
             <p>Dedicated teachers who inspire learning, character and confidence.</p>
         </div>
@@ -47,413 +52,335 @@
                 <p>Our qualified and caring teachers support students at every stage of their learning journey.</p>
             </div>
             <ul class="nav nav-pills faculty-tabs justify-content-center mt-4" id="facultyTabs" role="tablist">
-                <li class="nav-item" role="presentation"><button class="nav-link active" id="senior-tab" data-bs-toggle="pill" data-bs-target="#senior" type="button" role="tab" aria-controls="senior" aria-selected="true"><i class="bi bi-mortarboard me-2"></i>Senior Section</button></li>
-                <li class="nav-item" role="presentation"><button class="nav-link" id="primary-tab" data-bs-toggle="pill" data-bs-target="#primary" type="button" role="tab" aria-controls="primary" aria-selected="false"><i class="bi bi-book me-2"></i>Primary &amp; Eye</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link active" id="admin-tab" data-bs-toggle="pill" data-bs-target="#admin" type="button" role="tab" aria-controls="admin" aria-selected="true"><i class="bi bi-person-badge me-2"></i>Administration</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="senior-tab" data-bs-toggle="pill" data-bs-target="#senior" type="button" role="tab" aria-controls="senior" aria-selected="false"><i class="bi bi-mortarboard me-2"></i>Senior Section</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="middle-tab" data-bs-toggle="pill" data-bs-target="#middle" type="button" role="tab" aria-controls="middle" aria-selected="false"><i class="bi bi-journal-text me-2"></i>Middle Section</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="primary-tab" data-bs-toggle="pill" data-bs-target="#primary" type="button" role="tab" aria-controls="primary" aria-selected="false"><i class="bi bi-book me-2"></i>Primary Section</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="early-tab" data-bs-toggle="pill" data-bs-target="#early" type="button" role="tab" aria-controls="early" aria-selected="false"><i class="bi bi-balloon-heart me-2"></i>Early Years Section</button></li>
             </ul>
-            <!-- Senior Tab Start -->
             <div class="tab-content mt-5" id="facultyTabContent">
-                <!-- Senior Tab Start -->
-                <div class="tab-pane fade show active" id="senior" role="tabpanel" aria-labelledby="senior-tab" tabindex="0">
+                <!-- Administration Start -->
+                <div class="tab-pane fade show active" id="admin" role="tabpanel" aria-labelledby="admin-tab" tabindex="0">
+                    <!-- Administration: paste more cards here (Vice Principal, Coordinators, etc.) -->
                     <div class="row g-4">
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/erum-memon.jpg" alt="Teacher Name - Mathematics Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Section Head</span>
+                                <div class="teacher-photo"><img src="images/photoroom/Rabia Ashraf-Photoroom.png" alt="Rabia Ashraf - Principal" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Principal</span>
+                                    <h3>Rabia Ashraf</h3>
+                                    <p><i class="bi bi-mortarboard"></i>MA Education & BS Electrical Engineering</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/erum-memon-Photoroom.png" alt="Erum Memon - Section Head" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Section Head (Senior Section)</span>
                                     <h3>Erum Memon</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Master in English Lit & Education</p>
+                                    <p><i class="bi bi-mortarboard"></i>Master in English Lit &amp; Education</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/marium-irfan.jpg" alt="Teacher Name - Physics Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Economics Teacher</span>
-                                    <h3>Marium Irfan</h3>
-                                    <p><i class="bi bi-mortarboard"></i> M.Phil Business Administration</p>
+                                <div class="teacher-photo"><img src="images/photoroom/kulsoom-Photoroom.png" alt="Kulsoom Afaque - Section Head (EYE & Primary)" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Section Head (EYE & Primary)</span>
+                                    <h3>Kulsoom Afaque</h3>
+                                    <p><i class="bi bi-mortarboard"></i>MBA (Finance) + B.Ed</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/bisma-arshad.jpg" alt="Teacher Name - Chemistry Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">English Teacher</span>
-                                    <h3>Bisma M.Arshad</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.A English</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Aqsa Wakil.jpg" alt="Teacher Name - English Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Business Studies Teacher</span>
-                                    <h3>Aqsa Wakil</h3>
-                                    <p><i class="bi bi-mortarboard"></i>MBA Finance, M.Phil</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Osama Khan Pathan.jpg" alt="Teacher Name - Computer Science Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Chemistry Teacher</span>
-                                    <h3>Osama Khan Pathan</h3>
-                                    <p><i class="bi bi-mortarboard"></i>MA Chemistry</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Faraz Ansari.jpg" alt="Teacher Name - Biology Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Sociology Teacher</span>
-                                    <h3>Faraz Ansari</h3>
-                                    <p><i class="bi bi-mortarboard"></i>MA (H) English</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/S. Marghoob Ahmed.jpg" alt="Teacher Name - Urdu Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
-                                    <h3>S. Marghoob Ahmed</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.Phil, MBA Finance </p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Mohsin Mughal.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Physics Teacher</span>
-                                    <h3>Mohsin Mughal</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS Physics</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/sarwat-adnan.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
-                                    <h3>Sarwat Adnan</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.Sc (H) Maths</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Rehan Khan.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Chemistry Teacher</span>
-                                    <h3>Rehan Khan</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS Chemistry</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Adeel Mehmood.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Accounts Teacher</span>
-                                    <h3>Adeel Mehmood</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Master of Commerce</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Syed M. Tariq.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Computer Teacher</span>
-                                    <h3>Syed M. Tariq</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.Sc Computer</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Javerya.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Pakistan Studies Teacher</span>
-                                    <h3>Javerya</h3>
-                                    <p><i class="bi bi-mortarboard"></i>B.S (H) Geography</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Shumaila Khan.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Biology Teacher</span>
-                                    <h3>Shumaila Khan</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.Sc Physiology</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/iqra-noman.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Computer Teacher</span>
-                                    <h3>Iqra Shaikh</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Bs. Software engr, MBA (MIS)</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Hina Shah.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Islamiyat Teacher</span>
-                                    <h3>Hina Shah</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.A Islamiyat</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Kamran Khan.png" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Physics Teacher</span>
-                                    <h3>Kamran Khan</h3>
-                                    <p><i class="bi bi-mortarboard"></i>B.E Agriculture</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Rehan Ahmed Mazhari.png" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Accounts Teacher</span>
-                                    <h3>Rehan Ahmed Mazhari</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.A Economics</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Zahida Sheikh.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
-                                    <h3>Zahida Sheikh</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.A Urdu</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Fozia Ghulam Fareed.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
-                                    <h3>Fozia Ghulam Fareed</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.A Urdu</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Sawaq Shaikh.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
-                                    <h3>Sawaq Shaikh</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Bachelor of Mathematics</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Alam Sher.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Accounts & Business Studies Teacher</span>
-                                    <h3>Alam Sher</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.Com Finance</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Touseef Ali Siddiqui.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Biology Teacher</span>
-                                    <h3>Touseef Ali Siddiqui</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Pharm-D</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Faizan Ali.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">English Teacher</span>
-                                    <h3>Touseef Ali Siddiqui</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS English</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Tehreem Siddiqui.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">History Teacher</span>
-                                    <h3>Tehreem Siddiqui</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Bachelor of Science</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Sammon Azam.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">ICT & Math Teacher</span>
-                                    <h3>Sammon Azam</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS Computer Engineering</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ronum Shabbir.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">History & Geography Teacher</span>
-                                    <h3>Ronum Shabbir</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS (H) P.studies</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Maria khan.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Science Teacher</span>
-                                    <h3>Maria khan</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS Bio-Chemistry</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Arooba Ali.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
-                                    <h3>Arooba Ali</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS Urdu</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Soha Shaikh.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
-                                    <h3>Soha Shaikh</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS Statistics</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Areesha Naeem.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Art Teacher</span>
-                                    <h3>Areesha Naeem</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Bachelor in Arts</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Sabahat Gul.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
-                                    <h3>Sabahat Gul</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.A (H) Urdu</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Kishwer Fatima.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">History Teacher</span>
-                                    <h3>Kishwer Fatima</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.A English</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Wajeeha Shahid.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Science Teacher</span>
-                                    <h3>Wajeeha Shahid</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.Sc Botany</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Maaz Ansari.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Islamiyat Teacher</span>
-                                    <h3>Maaz Ansari</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS Islamic Studies</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Danish Soomro.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
-                                    <h3>Danish Soomro</h3>
-                                    <p><i class="bi bi-mortarboard"></i>MBA Finance</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ahsan Ali Shaikh.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Computer Lab Incharge</span>
-                                    <h3>Ahsan Ali Shaikh</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Bs Information Technology</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Fahad Ahmed.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Physics Lab Incharge</span>
-                                    <h3>Fahad Ahmed</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Bachelor of Commerce</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Samina Siddiqui.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Biology Lab Incharge</span>
-                                    <h3>Samina Siddiqui</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.Sc Zoology</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Afsheen Faizan.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Chemistry Lab Incharge</span>
-                                    <h3>Afsheen Faizan</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS (H) Biochemistry</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Uzma Lodhi.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Library Incharge</span>
-                                    <h3>Uzma Lodhi</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BLIS & M.A Urdu</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Syeda Tooba .jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Syeda Tooba -Photoroom.png" alt="Syeda Tooba - School Emotional Health Counselor" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">School Emotional Health Counselor</span>
                                     <h3>Syeda Tooba </h3>
                                     <p><i class="bi bi-mortarboard"></i>Bs (H) Psychology</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Noureen Fahad.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Noureen Fahad-Photoroom.png" alt="Noureen Fahad - Career Counsellor" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Career Counsellor</span>
                                     <h3>Noureen Fahad </h3>
                                     <p><i class="bi bi-mortarboard"></i>M.A Eng ling, M.A Economics</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                    </div>
+                </div>
+                <!-- Administration End -->
+
+                <!-- Senior Section Start -->
+                <div class="tab-pane fade" id="senior" role="tabpanel" aria-labelledby="senior-tab" tabindex="0"> 
+                    <div class="row g-4">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Mariya Lakho.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">P.E Teacher</span>
-                                    <h3>Mariya Lakho</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS (H) Physical Education Health & Sports Science</p>
+                                <div class="teacher-photo"><img src="images/photoroom/marium-irfan-Photoroom.png" alt="Marium Irfan - Economics Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Economics Teacher</span>
+                                    <h3>Marium Irfan</h3>
+                                    <p><i class="bi bi-mortarboard"></i> M.Phil Business Administration</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/M. Shariq Khan.jpg" alt="Teacher Name - Pakistan Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/bisma-arshad-Photoroom.png" alt="Bisma M.Arshad - English Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">English Teacher</span>
+                                    <h3>Bisma M.Arshad</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.A English</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Aqsa Wakil-Photoroom.png" alt="Aqsa Wakil - Business Studies Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Business Studies Teacher</span>
+                                    <h3>Aqsa Wakil</h3>
+                                    <p><i class="bi bi-mortarboard"></i>MBA Finance, M.Phil</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Osama Khan Pathan.jpg" alt="Osama Khan Pathan - Chemistry Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Chemistry Teacher</span>
+                                    <h3>Osama Khan Pathan</h3>
+                                    <p><i class="bi bi-mortarboard"></i>MA Chemistry</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Faraz Ansari-Photoroom.png" alt="Faraz Ansari - Sociology Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Sociology Teacher</span>
+                                    <h3>Faraz Ansari</h3>
+                                    <p><i class="bi bi-mortarboard"></i>MA (H) English</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/S. Marghoob Ahmed-Photoroom.png" alt="S. Marghoob Ahmed - Math Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
+                                    <h3>S. Marghoob Ahmed</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.Phil, MBA Finance </p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Mohsin Mughal-Photoroom.png" alt="Mohsin Mughal - Physics Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Physics Teacher</span>
+                                    <h3>Mohsin Mughal</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS Physics</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/sarwat-adnan-Photoroom.png" alt="Sarwat Adnan - Math Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
+                                    <h3>Sarwat Adnan</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.Sc (H) Maths</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Rehan Khan-Photoroom.png" alt="Rehan Khan - Chemistry Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Chemistry Teacher</span>
+                                    <h3>Rehan Khan</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS Chemistry</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Adeel Mehmood.png" alt="Adeel Mehmood - Accounts Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Accounts Teacher</span>
+                                    <h3>Adeel Mehmood</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Master of Commerce</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Syed M. Tariq-Photoroom.png" alt="Syed M. Tariq - Computer Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Computer Teacher</span>
+                                    <h3>Syed M. Tariq</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.Sc Computer</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Javerya-Photoroom.png" alt="Javerya - Pakistan Studies Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Pakistan Studies Teacher</span>
+                                    <h3>Javerya</h3>
+                                    <p><i class="bi bi-mortarboard"></i>B.S (H) Geography</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Shumaila Khan-Photoroom.png" alt="Shumaila Khan - Biology Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Biology Teacher</span>
+                                    <h3>Shumaila Khan</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.Sc Physiology</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/iqra-noman-Photoroom.png" alt="Iqra Shaikh - Computer Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Computer Teacher</span>
+                                    <h3>Iqra Shaikh</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Bs. Software engr, MBA (MIS)</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Hina Shah-Photoroom.png" alt="Hina Shah - Islamiyat Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Islamiyat Teacher</span>
+                                    <h3>Hina Shah</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.A Islamiyat</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Kamran Khan-Photoroom.png" alt="Kamran Khan - Physics Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Physics Teacher</span>
+                                    <h3>Kamran Khan</h3>
+                                    <p><i class="bi bi-mortarboard"></i>B.E Agriculture</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Rehan Ahmed Mazhari-Photoroom.png" alt="Rehan Ahmed Mazhari - Accounts Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Accounts Teacher</span>
+                                    <h3>Rehan Ahmed Mazhari</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.A Economics</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Zahida Sheikh-Photoroom.png" alt="Zahida Sheikh - Urdu Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
+                                    <h3>Zahida Sheikh</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.A Urdu</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Fozia Ghulam Fareed-Photoroom.png" alt="Fozia Ghulam Fareed - Urdu Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
+                                    <h3>Fozia Ghulam Fareed</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.A Urdu</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Sawaq Shaikh-Photoroom.png" alt="Sawaq Shaikh - Math Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
+                                    <h3>Sawaq Shaikh</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Bachelor of Mathematics</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Alam Sher.jpg" alt="Alam Sher - Accounts & Business Studies Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Accounts & Business Studies Teacher</span>
+                                    <h3>Alam Sher</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.Com Finance</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Touseef Ali Siddiqui-Photoroom.png" alt="Touseef Ali Siddiqui - Biology Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Biology Teacher</span>
+                                    <h3>Touseef Ali Siddiqui</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Pharm-D</p>
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Danish Soomro-Photoroom.png" alt="Danish Soomro - Math Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
+                                    <h3>Danish Soomro</h3>
+                                    <p><i class="bi bi-mortarboard"></i>MBA Finance</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ahsan Ali Shaikh-Photoroom.png" alt="Ahsan Ali Shaikh - Computer Lab Incharge" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Computer Lab Incharge</span>
+                                    <h3>Ahsan Ali Shaikh</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Bs Information Technology</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Fahad Ahmed-Photoroom.png" alt="Fahad Ahmed - Physics Lab Incharge" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Physics Lab Incharge</span>
+                                    <h3>Fahad Ahmed</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Bachelor of Commerce</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Samina Siddiqui-Photoroom.png" alt="Samina Siddiqui - Biology Lab Incharge" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Biology Lab Incharge</span>
+                                    <h3>Samina Siddiqui</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.Sc Zoology</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Afsheen Faizan.png" alt="Afsheen Faizan - Chemistry Lab Incharge" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Chemistry Lab Incharge</span>
+                                    <h3>Afsheen Faizan</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS (H) Biochemistry</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Uzma Lodhi-Photoroom.png" alt="Uzma Lodhi - Library Incharge" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Library Incharge</span>
+                                    <h3>Uzma Lodhi</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BLIS &amp; M.A Urdu</p>
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Mariya Lakho-Photoroom.png" alt="Mariya Lakho - P.E Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">P.E Teacher</span>
+                                    <h3>Mariya Lakho</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS (H) Physical Education Health &amp; Sports Science</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/M. Shariq Khan-Photoroom.png" alt="M. Shariq Khan - P.E Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">P.E Teacher</span>
                                     <h3>M. Shariq Khan</h3>
                                     <p><i class="bi bi-mortarboard"></i>B.S Physical Education</p>
@@ -462,311 +389,426 @@
                         </div>
                     </div>
                 </div>
-                <!-- Senior Tab End -->
+                <!-- Senior Section End -->
 
-                <!-- Junior Tab Start -->
-                <div class="tab-pane fade" id="primary" role="tabpanel" aria-labelledby="primary-tab" tabindex="0">
+                <!-- Middle Section Start -->
+                <div class="tab-pane fade" id="middle" role="tabpanel" aria-labelledby="middle-tab" tabindex="0">
+                    <!-- Middle Section: paste teacher cards here -->
                     <div class="row g-4">
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/kulsoom.jpeg" alt="Teacher Name - English Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">Section Head (EYE & Primary)</span>
-                                    <h3>Kulsoom Afaque</h3>
-                                    <p><i class="bi bi-mortarboard"></i>MBA (Finance) + B.Ed</p>
+                                <div class="teacher-photo"><img src="images/photoroom/Faizan Ali-Photoroom.png" alt="Faizan Ali - English Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">English Teacher</span>
+                                    <h3>Faizan Ali</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS English</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Mehrunnisa.jpeg" alt="Teacher Name - English Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Tehreem Siddiqui-Photoroom.png" alt="Tehreem Siddiqui - History Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">History Teacher</span>
+                                    <h3>Tehreem Siddiqui</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Bachelor of Science</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Sammon Azam.jpg" alt="Sammon Azam - ICT & Math Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">ICT & Math Teacher</span>
+                                    <h3>Sammon Azam</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS Computer Engineering</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ronum Shabbir-Photoroom.png" alt="Ronum Shabbir - History & Geography Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">History & Geography Teacher</span>
+                                    <h3>Ronum Shabbir</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS (H) P.studies</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Maria khan-Photoroom.png" alt="Maria khan - Science Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Science Teacher</span>
+                                    <h3>Maria khan</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS Bio-Chemistry</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Arooba Ali-Photoroom.png" alt="Arooba Ali - Urdu Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
+                                    <h3>Arooba Ali</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS Urdu</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Soha Shaikh-Photoroom.png" alt="Soha Shaikh - Math Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Math Teacher</span>
+                                    <h3>Soha Shaikh</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS Statistics</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Areesha Naeem-Photoroom.png" alt="Areesha Naeem - Art Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Art Teacher</span>
+                                    <h3>Areesha Naeem</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Bachelor in Arts</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Sabahat Gul-Photoroom.png" alt="Sabahat Gul - Urdu Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
+                                    <h3>Sabahat Gul</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.A (H) Urdu</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Kishwer Fatima-Photoroom.png" alt="Kishwer Fatima - History Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">History Teacher</span>
+                                    <h3>Kishwer Fatima</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.A English</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Wajeeha Shahid-Photoroom.png" alt="Wajeeha Shahid - Science Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Science Teacher</span>
+                                    <h3>Wajeeha Shahid</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.Sc Botany</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Maaz Ansari-Photoroom.png" alt="Maaz Ansari - Islamiyat Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">Islamiyat Teacher</span>
+                                    <h3>Maaz Ansari</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS Islamic Studies</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <!-- Middle Section End -->
+
+                <!-- Primary Section Start -->
+                <div class="tab-pane fade" id="primary" role="tabpanel" aria-labelledby="primary-tab" tabindex="0">    
+                    <div class="row g-4">
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Mehrunnisa-Photoroom.png" alt="Mehrunnisa Chan - Maths Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Maths Teacher</span>
                                     <h3>Mehrunnisa Chan</h3>
                                     <p><i class="bi bi-mortarboard"></i>BE</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Rafia.jpeg" alt="Teacher Name - English Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Rafia.jpeg" alt="Rafia Umer - Islamiyat Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Islamiyat Teacher</span>
                                     <h3>Rafia Umer</h3>
                                     <p><i class="bi bi-mortarboard"></i>MA Urdu , MA Islamiyat </p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Farhana.jpeg" alt="Teacher Name - English Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Farhana.jpeg" alt="Farhana Naz - Urdu / Islamiyat Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Urdu / Islamiyat Teacher</span>
                                     <h3>Farhana Naz</h3>
                                     <p><i class="bi bi-mortarboard"></i>B.A</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Mahwish Haroon.jpg" alt="Teacher Name - English Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Mahwish Haroon-Photoroom.png" alt="Mahwish Haroon - S.St / G.K Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">S.St / G.K Teacher</span>
                                     <h3>Mahwish Haroon</h3>
                                     <p><i class="bi bi-mortarboard"></i>M.A in Islamic Culture</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms Malka.jpeg" alt="Teacher Name - Mathematics Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Malka Khan</h3>
-                                    <p><i class="bi bi-mortarboard"></i>MBA</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Fatima ali.jpeg" alt="Teacher Name - Urdu Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Fatima Ali</h3>
-                                    <p><i class="bi bi-mortarboard"></i>M.A (Eng) + B.Ed + EClD</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Reema.jpeg" alt="Teacher Name - General Science Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Reema Sultana</h3>
-                                    <p><i class="bi bi-mortarboard"></i>B.A</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms Nihan.jpeg" alt="Teacher Name - Islamiyat Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Syeda Nihan Fatima</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS Hons (Telecom), B.Ed</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. nasreen.jpeg" alt="Teacher Name - Art & Craft Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Nasreen Lashari</h3>
-                                    <p><i class="bi bi-mortarboard"></i>B.Com</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Madiha Urooj.jpeg" alt="Teacher Name - Computer Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Madiha Urooj</h3>
-                                    <p><i class="bi bi-mortarboard"></i>B.Sc + Early childhood Education 1 year Diploma</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Aliza.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Aliza Ghouri</h3>
-                                    <p><i class="bi bi-mortarboard"></i>Graduate + B.Ed (Conti:) + Early childhood education (one year) Diploma</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Noreen.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Noreen Rehman</h3>
-                                    <p><i class="bi bi-mortarboard"></i>B. Ed</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Shah Bib.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Shah Bibi</h3>
-                                    <p><i class="bi bi-mortarboard"></i>B.Sc</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Miss Shama Ajmal.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Shama Ajmal</h3>
-                                    <p><i class="bi bi-mortarboard"></i>MSc (Psychology) + 1 year Deploma of Early Education (ECE)</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Aiza arbab.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Aiza Arbab</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS (English)</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. chanbali.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
-                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
-                                    <h3>Chanbali Karim</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BS (English)</p>
-                                </div>
-                            </article>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
-                            <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Mahrukh.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Mahrukh-Photoroom.png" alt="Mahrukh Tahir - Tajweed Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Tajweed Teacher</span>
                                     <h3>Mahrukh Tahir</h3>
                                     <p><i class="bi bi-mortarboard"></i>Masters in Islamiyat</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Iqra.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Iqra-Photoroom.png" alt="Syeda Iqra Shah - Maths Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Maths Teacher</span>
                                     <h3>Syeda Iqra Shah</h3>
                                     <p><i class="bi bi-mortarboard"></i>BS (Mathematics)</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Javeriya.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Javeriya-Photoroom.png" alt="Jawerirya Ishrat - ICT Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">ICT Teacher</span>
                                     <h3>Jawerirya Ishrat</h3>
                                     <p><i class="bi bi-mortarboard"></i>D.I.T + B.A</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Dua.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Dua-Photoroom.png" alt="Dua Kaleem - Science / G.K Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Science / G.K Teacher</span>
                                     <h3>Dua Kaleem</h3>
                                     <p><i class="bi bi-mortarboard"></i>Pharm D</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Ambreen.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Ambreen-Photoroom.png" alt="Ambreen Sahar - Maths Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Maths Teacher</span>
                                     <h3>Ambreen Sahar</h3>
                                     <p><i class="bi bi-mortarboard"></i>ACCA</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Nida.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Nida-Photoroom.png" alt="Nida Batool - English / G.K Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">English / G.K Teacher</span>
                                     <h3>Nida Batool</h3>
                                     <p><i class="bi bi-mortarboard"></i>BSc, B.Ed</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Aiman.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Aiman-Photoroom.png" alt="Aiman Faisal - Arts Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Arts Teacher</span>
                                     <h3>Aiman Faisal</h3>
                                     <p><i class="bi bi-mortarboard"></i>Bachelors in Fine Arts</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Sehrish.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Sehrish-Photoroom.png" alt="Sehrish Ayoub - English Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">English Teacher</span>
                                     <h3>Sehrish Ayoub</h3>
                                     <p><i class="bi bi-mortarboard"></i>BS hons </p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Shama Noe.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Shama Noe-Photoroom.png" alt="Shama Noel - English Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">English Teacher</span>
                                     <h3>Shama Noel</h3>
                                     <p><i class="bi bi-mortarboard"></i>B.Ed + Masters in English</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms Tehreem Khan.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms Tehreem Khan-Photoroom.png" alt="Tehreem Khan - Urdu / Islamiyat Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Urdu / Islamiyat Teacher</span>
                                     <h3>Tehreem Khan</h3>
                                     <p><i class="bi bi-mortarboard"></i>M.Ed + M.A (Urdu)</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Sana.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Sana-Photoroom.png" alt="Sana Khaleeque - Urdu Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Urdu Teacher</span>
                                     <h3>Sana Khaleeque</h3>
                                     <p><i class="bi bi-mortarboard"></i>M.A (Urdu)</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Rashna.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Rashna-Photoroom.png" alt="Rashna Memon - English / G.K Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">English / G.K Teacher </span>
                                     <h3>Rashna Memon</h3>
                                     <p><i class="bi bi-mortarboard"></i>M.A English (Literature)</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Ms. Zubaida Rajper.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Zubaida Rajper-Photoroom.png" alt="Zubaida Rajper - Math / G.K / ICT Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Math / G.K / ICT Teacher </span>
                                     <h3>Zubaida Rajper</h3>
                                     <p><i class="bi bi-mortarboard"></i>MBA (Finance) + M.A (Eng) B.Ed</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/xavier.png" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/xavier-Photoroom.png" alt="Xavier John - Music Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Music Teacher</span>
                                     <h3>Xavier John</h3>
-                                    <p><i class="bi bi-mortarboard"></i>BSc + Certified from Sindh Institute of Music & Performing Arts (SIMPA)</p>
+                                    <p><i class="bi bi-mortarboard"></i>BSc + Certified from Sindh Institute of Music &amp; Performing Arts (SIMPA)</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/mubashir.jpg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/mubashir.jpg" alt="Mubashar Rehman - P.E Teacher" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">P.E Teacher</span>
                                     <h3>Mubashar Rehman</h3>
                                     <p><i class="bi bi-mortarboard"></i>BS (PE) + B.Com + B.A</p>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                        <div class="col-6 col-lg-4 col-xl-3">
                             <article class="teacher-card">
-                                <div class="teacher-photo"><img src="images/faculty/Mr. Karim Bux.jpeg" alt="Teacher Name - Social Studies Teacher"></div>
+                                <div class="teacher-photo"><img src="images/photoroom/Mr. Karim Bux.jpeg" alt="Karim Bux - Librarian" loading="lazy" decoding="async"></div>
                                 <div class="teacher-info"><span class="teacher-subject">Librarian</span>
-                                    <h3>Karim Bux </h3>
+                                    <h3>Karim Bux</h3>
                                     <p><i class="bi bi-mortarboard"></i>BS in library Science</p>
                                 </div>
                             </article>
                         </div>
                     </div>
                 </div>
-                <!-- Junior Tab End -->
+                <!-- Primary Section End -->
+
+                <!-- Early Years Section Start -->
+                <div class="tab-pane fade" id="early" role="tabpanel" aria-labelledby="early-tab" tabindex="0">   
+                    <div class="row g-4">
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms Malka-Photoroom.png" alt="Malka Khan - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Malka Khan</h3>
+                                    <p><i class="bi bi-mortarboard"></i>MBA</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Fatima Ali-Photoroom.png" alt="Fatima Ali - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Fatima Ali</h3>
+                                    <p><i class="bi bi-mortarboard"></i>M.A (Eng) + B.Ed + EClD</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Reema-Photoroom.png" alt="Reema Sultana - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Reema Sultana</h3>
+                                    <p><i class="bi bi-mortarboard"></i>B.A</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms Nihan-Photoroom.png" alt="Syeda Nihan Fatima - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Syeda Nihan Fatima</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS Hons (Telecom), B.Ed</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. nasreen-Photoroom.png" alt="Nasreen Lashari - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Nasreen Lashari</h3>
+                                    <p><i class="bi bi-mortarboard"></i>B.Com</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Madiha Urooj-Photoroom.png" alt="Madiha Urooj - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Madiha Urooj</h3>
+                                    <p><i class="bi bi-mortarboard"></i>B.Sc + Early childhood Education 1 year Diploma</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Aliza-Photoroom.png" alt="Aliza Ghouri - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Aliza Ghouri</h3>
+                                    <p><i class="bi bi-mortarboard"></i>Graduate + B.Ed (Conti:) + Early childhood education (one year) Diploma</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Noreen-Photoroom.png" alt="Noreen Rehman - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Noreen Rehman</h3>
+                                    <p><i class="bi bi-mortarboard"></i>B. Ed</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Shah Bib-Photoroom.png" alt="Shah Bibi - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Shah Bibi</h3>
+                                    <p><i class="bi bi-mortarboard"></i>B.Sc</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Miss Shama Ajmal-Photoroom.png" alt="Shama Ajmal - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Shama Ajmal</h3>
+                                    <p><i class="bi bi-mortarboard"></i>MSc (Psychology) + 1 year Deploma of Early Education (ECE)</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. Aiza arbab-Photoroom.png" alt="Aiza Arbab - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Aiza Arbab</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS (English)</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-6 col-lg-4 col-xl-3">
+                            <article class="teacher-card">
+                                <div class="teacher-photo"><img src="images/photoroom/Ms. chanbali-Photoroom.png" alt="Chanbali Karim - EYE Teacher" loading="lazy" decoding="async"></div>
+                                <div class="teacher-info"><span class="teacher-subject">EYE Teacher</span>
+                                    <h3>Chanbali Karim</h3>
+                                    <p><i class="bi bi-mortarboard"></i>BS (English)</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <!-- Early Years Section End -->
+
             </div>
         </div>
     </section>
